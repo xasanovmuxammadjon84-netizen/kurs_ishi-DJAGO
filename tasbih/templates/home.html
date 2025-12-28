@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tasbih Loyihasi</title>
+    <style>
+        body { text-align: center; font-family: sans-serif; padding-top: 50px; }
+        .count { font-size: 80px; color: green; }
+        .btn { padding: 10px 20px; font-size: 20px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>{{ tasbih.title }}</h1>
+    <div class="count">{{ tasbih.count }}</div>
+    
+    <a href="{% url 'increment' %}"><button class="btn">Sanoqni oshirish (+1)</button></a>
+    <br><br>
+    <a href="{% url 'reset' %}"><button class="btn" style="color: red;">Nolga tushirish</button></a>
+</body>
+</html>
